@@ -39,7 +39,7 @@
     "remark-yaml-config": "^7.0.0",
     "tss-react": "^4.8.8",
     "unified": "^11.0.4",
-    "yaml": "^2.3.4"
+    "yaml": "^2.8.3"
   },
   "devDependencies": {
     "@storybook/addon-coverage": "^1.0.0",
